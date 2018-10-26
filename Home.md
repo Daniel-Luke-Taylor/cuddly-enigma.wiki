@@ -4,11 +4,11 @@ Group 3
 
 [Description]
 
-Brief
-Requirements
-Low-Fidelity Prototypes
-High-Fidelity Prototypes and designs
-Testing Feedback
-Evaluation
+[Brief](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/wiki/Brief)
+[Requirements and Specifications](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/wiki/Requirements-and-Specifications)
+[Low Fidelity Prototypes](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/wiki/Low-Fidelity-Prototypes)
+[High Fidelity Prototypes and Designs](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/wiki/High-Fidelity-Prototypes-and-designs)
+[Feedback](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/wiki/Feedback)
+[Evaluation](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/wiki/Evaluation)
 
 
