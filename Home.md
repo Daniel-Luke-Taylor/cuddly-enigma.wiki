@@ -3,7 +3,7 @@ Group 3
 ## Project Description
 
 [Description]
-
+* 
 [Brief](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/wiki/Brief)
 [Requirements and Specifications](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/wiki/Requirements-and-Specifications)
 [Low Fidelity Prototypes](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/wiki/Low-Fidelity-Prototypes)
