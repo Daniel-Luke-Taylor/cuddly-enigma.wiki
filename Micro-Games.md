@@ -5,7 +5,7 @@
 ## Lockpick
 ![](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/blob/master/Design/Scanned%20Photos/Lockpick%20Minigame%20Storyboard.jpg?raw=true)
 ## Photograph Reconstruction
-https://github.com/Daniel-Luke-Taylor/cuddly-enigma/blob/master/Design/Scanned%20Photos/Photograph%20Minigame%20Storyboard.jpg
+![](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/blob/master/Design/Scanned%20Photos/Photograph%20Minigame%20Storyboard.jpg)
 ## Compare Documents
 ![](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/blob/master/Design/Scanned%20Photos/Spot%20the%20Difference%20Minigame%20Storyboard.jpg?raw=true)
 ## Spot Statement Discrepancies
