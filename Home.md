@@ -10,4 +10,4 @@ A interactive website advertising a book. The website will act as a short preque
 * [Feedback](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/wiki/Feedback)
 * [Evaluation](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/wiki/Evaluation)
 
-https://marvelapp.com/63576h3/screen/49857084
+https://marvelapp.com/63576h3
