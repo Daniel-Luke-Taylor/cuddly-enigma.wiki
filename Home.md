@@ -9,5 +9,3 @@ A interactive website advertising a book. The website will act as a short preque
 * [High Fidelity Prototypes and Designs](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/wiki/High-Fidelity-Prototypes-and-designs)
 * [Feedback](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/wiki/Feedback)
 * [Evaluation](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/wiki/Evaluation)
-
-https://marvelapp.com/63576h3
