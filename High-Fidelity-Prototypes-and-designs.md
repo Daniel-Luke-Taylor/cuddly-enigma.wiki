@@ -19,7 +19,7 @@ The 'Evidence' page contains the minigames for the user to interact with. There 
 ![](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/blob/master/Design/Prototype%20Site/High-Fidelity/JPEGS/Book.jpg?raw=true)
 The 'Book' page contains information about the book, including the author, summary of the story and details of where to buy the book online. This page will only become viewable after the user has completed all of the minigames, where they find out details of the story. The link to buy the book will still be available for the user to click on.  
 ## Microgames designs
-Lockbox
+# Lockbox
 ![](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/blob/master/Design/Prototype%20Site/High-Fidelity/JPEGS/LockBoxGame.jpg?raw=true)
 The Lockbox Minigame involves the user trying to unlock a virtual lockbox by adjusting a slider. The slider has a small area that enables the user to win, meaning the user has to be accurate. 
 
