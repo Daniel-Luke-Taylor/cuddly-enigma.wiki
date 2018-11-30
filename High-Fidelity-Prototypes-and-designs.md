@@ -22,12 +22,16 @@ The 'Book' page contains information about the book, including the author, summa
 Lockbox
 ![](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/blob/master/Design/Prototype%20Site/High-Fidelity/JPEGS/LockBoxGame.jpg?raw=true)
 The Lockbox Minigame involves the user trying to unlock a virtual lockbox by adjusting a slider. The slider has a small area that enables the user to win, meaning the user has to be accurate. 
+
 Decoder
 ![](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/blob/master/Design/Prototype%20Site/High-Fidelity/JPEGS/DecoderGame.jpg?raw=true)
 The Decoder Minigame presents the user with a 3-digit combination to try to guess, by finding the combination hidden throughout the game/website.  
+
 Photograph
 ![](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/blob/master/Design/Prototype%20Site/High-Fidelity/JPEGS/PhotographGame.jpg?raw=true)
+
 Comparing Documents
 ![](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/blob/master/Design/Prototype%20Site/High-Fidelity/JPEGS/DocumentGame.jpg?raw=true)
+
 Comparing Statements
 ![](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/blob/master/Design/Prototype%20Site/High-Fidelity/JPEGS/StatementsGame.jpg?raw=true)
