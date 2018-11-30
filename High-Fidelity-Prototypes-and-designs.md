@@ -29,6 +29,7 @@ The Decoder Minigame presents the user with a 3-digit combination to try to gues
 
 ### Photograph
 ![](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/blob/master/Design/Prototype%20Site/High-Fidelity/JPEGS/PhotographGame.jpg?raw=true)
+The Photograph Minigame requires the user to reconstruct an image that has been disassembled 
 
 ### Comparing Documents
 ![](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/blob/master/Design/Prototype%20Site/High-Fidelity/JPEGS/DocumentGame.jpg?raw=true)
