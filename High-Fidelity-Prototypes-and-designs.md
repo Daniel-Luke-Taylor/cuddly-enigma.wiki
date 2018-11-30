@@ -33,10 +33,12 @@ The Decoder Minigame presents the user with a 3-digit combination to try to gues
 
 ### Photograph
 ![](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/blob/master/Design/Prototype%20Site/High-Fidelity/JPEGS/PhotographGame.jpg?raw=true)
-The Photograph Minigame requires the user to reconstruct an image that has been disassembled 
+The Photograph Minigame requires the user to reconstruct an image that has been disassembled, in order to unlock more information from the 'Casefile' page about a character, evidence or a clue.
 
 ### Comparing Documents
 ![](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/blob/master/Design/Prototype%20Site/High-Fidelity/JPEGS/DocumentGame.jpg?raw=true)
+The Comparing Documents Minigame asks the user to compare two versions of the same document, in order to find the discrepancies between them. The documents contain multiple mistakes, and the user must find all of them in order to complete the minigame. 
 
 ### Comparing Statements
 ![](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/blob/master/Design/Prototype%20Site/High-Fidelity/JPEGS/StatementsGame.jpg?raw=true)
+The Comparing Statements Minigame presents multiple different statements to the user from different characters, and the user must read all of them to find which ones are false and do not align with the rest of the statements, to find the guilty person.
