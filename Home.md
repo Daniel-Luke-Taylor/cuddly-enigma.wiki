@@ -1,6 +1,6 @@
 # Detective website
 Group 3
-## Project Description
+## Artefact Concept and Vision
 
 The team aspired to create a cross medium production to employ a large variety of skillsets into the project. It was to advertise a product in a meaningful and creative way, while also cutting off the least number of consumers by targeting a large platform.
 
