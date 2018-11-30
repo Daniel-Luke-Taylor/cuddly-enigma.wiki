@@ -19,19 +19,19 @@ The 'Evidence' page contains the minigames for the user to interact with. There 
 ![](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/blob/master/Design/Prototype%20Site/High-Fidelity/JPEGS/Book.jpg?raw=true)
 The 'Book' page contains information about the book, including the author, summary of the story and details of where to buy the book online. This page will only become viewable after the user has completed all of the minigames, where they find out details of the story. The link to buy the book will still be available for the user to click on.  
 ## Microgames designs
-# Lockbox
+### Lockbox
 ![](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/blob/master/Design/Prototype%20Site/High-Fidelity/JPEGS/LockBoxGame.jpg?raw=true)
 The Lockbox Minigame involves the user trying to unlock a virtual lockbox by adjusting a slider. The slider has a small area that enables the user to win, meaning the user has to be accurate. 
 
-Decoder
+### Decoder
 ![](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/blob/master/Design/Prototype%20Site/High-Fidelity/JPEGS/DecoderGame.jpg?raw=true)
 The Decoder Minigame presents the user with a 3-digit combination to try to guess, by finding the combination hidden throughout the game/website.  
 
-Photograph
+### Photograph
 ![](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/blob/master/Design/Prototype%20Site/High-Fidelity/JPEGS/PhotographGame.jpg?raw=true)
 
-Comparing Documents
+### Comparing Documents
 ![](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/blob/master/Design/Prototype%20Site/High-Fidelity/JPEGS/DocumentGame.jpg?raw=true)
 
-Comparing Statements
+### Comparing Statements
 ![](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/blob/master/Design/Prototype%20Site/High-Fidelity/JPEGS/StatementsGame.jpg?raw=true)
