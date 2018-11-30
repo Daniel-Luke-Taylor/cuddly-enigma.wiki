@@ -8,6 +8,7 @@ https://daniel-luke-taylor.github.io/cuddly-enigma/
 ## Website pages
 ### Home
 ![](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/blob/master/Design/Prototype%20Site/High-Fidelity/JPEGS/Home.jpg?raw=true)
+The 'Home' page is the first page the user will see when they open the website. This page provides the brief for the user, and sets out the task of navigating through the website to complete the minigames, and learn more about the book in the process.
 ### Casefile
 ![](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/blob/master/Design/Prototype%20Site/High-Fidelity/JPEGS/CaseFile.jpg?raw=true)
 ### Evidence
