@@ -14,7 +14,7 @@ The 'Home' page is the first page the user will see when they open the website. 
 The 'Casefile' page provides the user with information about the characters in the book. As the user navigates through the website and completes more minigames, they learn more about each character. Information that would have previously been greyed out will be revealed, until all information is revealed. 
 ### Evidence
 ![](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/blob/master/Design/Prototype%20Site/High-Fidelity/JPEGS/Evidence.jpg?raw=true)
-The 'Evidence' page contains 
+The 'Evidence' page contains the minigames for the user to interact with. There are 5 minigames, each of which unlocks more information on the 'Casefile' page. The games will be displayed in browser, 
 ### Book
 ![](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/blob/master/Design/Prototype%20Site/High-Fidelity/JPEGS/Book.jpg?raw=true)
 ## Microgames designs
