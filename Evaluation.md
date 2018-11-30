@@ -1,6 +1,6 @@
 # Evaluation
 ## Heuristic Evaluations
-* [Daniel](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/blob/master/Design/Evaluation/Heuristic%20Evaluation%20Daniel.docx)
+* [Daniel](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/blob/master/Design/Evaluation/Heuristic%20Evaluation%20Daniel.pdf)
 * 
 *
 ## Evaluation Summary
