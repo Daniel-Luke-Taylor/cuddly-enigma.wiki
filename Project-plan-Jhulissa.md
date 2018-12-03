@@ -1,6 +1,7 @@
 As a group we assigned tasks to have the final product ready CW2
 
 Dominik has the following tasks: Site Art work, 3D Models, Textures, Microgame Illustrations, Microgame Sounds, Fill website with content, Implement Fixes based on testing, Website Testing, Final touch-ups before submission. 
+
 •	As an artist Dominik will be taking care of every artistic task to give the final product a good presentation.
 Carly has the following tasks: 3D Models, Textures, UI theme/Design, Microgame Sounds, Story Design, Website Text Content, Fill website with content, Website Testing, Final touch-ups before submission
 
