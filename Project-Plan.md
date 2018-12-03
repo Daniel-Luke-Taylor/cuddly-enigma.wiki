@@ -3,9 +3,9 @@ https://app.teamweek.com/#pg/Uavyx_ip8a5PLqRzlMMDU_ett8MXR6MY
 # Trello
 https://trello.com/b/XWzxJGEH/cuddly-enigma
 # Plan Detail
-Dominik has the following tasks: Site Art work, 3D Models, Textures, Microgame Illustrations, Microgame Sounds, Fill website with content, Implement Fixes based on testing, Website Testing, Final touch-ups before submission.
-
 * As an artist Dominik will be taking care of every artistic task to give the final product a good presentation.
+
+Dominik has the following tasks: Site Art work, 3D Models, Textures, Microgame Illustrations, Microgame Sounds, Fill website with content, Implement Fixes based on testing, Website Testing, Final touch-ups before submission.
 
 * Because there’s two designers it will be easier to have the project done for the final deadline as the work could be split out and get it done on time.
 
