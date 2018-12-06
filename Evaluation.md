@@ -5,4 +5,5 @@
 * [Jhulissa](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/blob/master/Design/Evaluation/Heuristic%20Evaluation.pdf)
 ## Evaluation Summary
 ### Concerns established
-####
+#### How to use the website
+A common problem discovered was using the website and how it operates. Upon accessing the website, the user will be greeted with an introduction giving them the exposition for the website’s plot. In its prototype state, the website’s welcome  page only gives a brief description of the plot and the role of the user as detective. However, it does not explicitly outline how the site operates and how it can be interacted with to tell the narrative. A possible solution to this would be to have a popup with detailed instructions on how the website flows, giving screengrabs and annotations to educate the user. Another more engaging solution would be to have prompts appear on screen that the user must follow (such as yellow highlights around tabs to click) in a tutorial stage up to the first piece of evidence. Once they have played through the first piece of evidence they will have a full understanding of how the website works and can progress with ease. Alternatively, this could be shown in a video that pops up to the user, not allowing them to proceed until the video has concluded so they can fully understand everything.
