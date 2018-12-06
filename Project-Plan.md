@@ -13,4 +13,4 @@ Jhulissa and Carly have the followings tasks: 3D Models, Textures, UI theme/Desi
 
 * In this case Daniel is the one responsible to have all the microgames functioning, implementing any assets and taking care of any details as a game engineer.
 
-Daniel has the following tasks: Microgame - Compare Documents, Microgame - Compare Statements, Microgame – Decoder, Microgame – Lockbox, Microgame – Photograph, Microgame Scripts, Microgame Sounds, Website Template, Fill website with content, Implement Fixes based on testing, Website Testing, Final touch-ups before submission.
+Daniel has the following tasks: Microgame Development, Microgame Sounds, Website Template, Fill website with content, Implement Fixes based on testing, Website Testing, Final touch-ups before submission.
