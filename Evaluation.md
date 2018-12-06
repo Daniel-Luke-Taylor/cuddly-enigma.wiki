@@ -11,7 +11,7 @@ The site in its current state is not clear enough about the product it is attemp
 
 The minigames in the prototype are not currently embedded into the website directly and are only accessible via external links. For the prototype, this is not a big concern but must be resolved for the final version. A larger concern is that minigames cannot currently be exited once accessed. Adding a button inside of the web player can resolve this or having the minigame embedded in a window inside of a page equipped with a back button will also resolve this issue.
 
-Currently, the prototype website does not indicate which elements are links and interactable. This can be resolved with the use of highlights such as a yellow outlines of when hovering over an interactive element.
+Currently, the prototype website does not indicate which elements are links and interactable. This can be resolved with the use of highlights such as a yellow outline of when hovering over an interactive element.
 
 ### Successful Findings
 The website currently operates normally with no broken links and allows the user access to all pages. The navigational tab buttons can be easily accessed and link to the corresponding page.
