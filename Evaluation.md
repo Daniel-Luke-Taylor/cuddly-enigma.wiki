@@ -2,7 +2,7 @@
 ## Heuristic Evaluations
 * [Daniel](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/blob/master/Design/Evaluation/Heuristic%20Evaluation%20Daniel.pdf)
 * [Carly](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/blob/master/Design/Evaluation/Heuristic%20Evaluation.pdf)
-* [Jhulissa](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/blob/master/Design/Evaluation/Heuristic%20Evaluation.pdf)
+* [Jhulissa](https://github.com/Daniel-Luke-Taylor/cuddly-enigma/blob/master/Design/Evaluation/Heuristic%20Evaluation%20Worksheet%20Jhulissa.pdf)
 ## Evaluation Summary
 ### Concerns established
 Upon accessing the website, the user will be greeted with an introduction giving them the exposition for the website’s plot. In its prototype state, the website’s welcome page only gives a brief description of the plot and the role of the user as detective. However, it does not explicitly outline how the site operates and how it can be interacted with to tell the narrative. A possible solution to this would be to have a popup with detailed instructions on how the website flows. Another more engaging solution would be to have tutorial prompts the user must follow.
