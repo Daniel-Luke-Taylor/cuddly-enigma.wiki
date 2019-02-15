@@ -13,7 +13,7 @@
 -	Code Safe Model + Textures + Close up of combination
 
 ###	Character Photographs (Dominic)
--	Refine photographs with police sketch style
+-	Refine photographs as facial composites
 -	Photograph of killer with victim + tear for minigame
 
 ## Sprint Review
