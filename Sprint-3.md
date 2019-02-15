@@ -1,5 +1,6 @@
 # Sprint 3
 ### Date: 15/02/2019 - 01/03/2019
+### Sprint Master: Dominic
 
 ## Sprint Tasks
 ###	... (Daniel)
