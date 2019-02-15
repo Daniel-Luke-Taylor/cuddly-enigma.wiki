@@ -1,5 +1,6 @@
 # Sprint 2
 ### Date: 01/02/2019 - 15/02/2019
+### Sprint Master: Daniel
 
 ## Sprint Tasks
 ### Create website textures(Dominic)
