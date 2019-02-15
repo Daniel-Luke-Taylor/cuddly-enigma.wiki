@@ -8,8 +8,13 @@
 -	
 ###	... (Jhulissa)
 -	
-###	... (Dominic)
--	
+###	3D Modelling (Dominic)
+-	Lockbox Model + Textures
+-	Code Safe Model + Textures + Close up of combination
+
+###	Character Photographs (Dominic)
+-	Refine photographs with police sketch style
+-	Photograph of killer with victim + tear for minigame
 
 ## Sprint Review
 
