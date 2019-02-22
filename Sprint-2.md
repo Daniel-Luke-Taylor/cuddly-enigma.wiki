@@ -29,3 +29,23 @@
 - Implement styling to site(Daniel, Carly, Julissa)
 
 ## Sprint Review
+### Week 1
+- Website textures mostly completed, need a texture for the top of the page.
+- Character portraits in progress to be completed by next week, photograph yet to be started.
+- A start on the other visual assets nothing tangible yet.
+
+- Microgames functional in deployment, cookies mostly functional slightly buggy with the conversion to webgl.
+
+- Website text content underway, most notibly brief is completed alongside casefile text.
+
+- Current assets added to the deployment during session, styling still in progress.
+### Week 2
+- Website textures completed, designer issues with the contrast of the folder texture.
+- Character portraits prototypes, still need further refinement. 
+- Visual assets seen little development.
+
+- Microgames bugs fixed, site can now be completed, ready for user testing minus some asset implementation.
+
+- Text content mostly completed, there may still be odd sections missing, to be found in testing.
+
+- Current assets added to the deployment during session, styling added but some tweaks may be necessary.
