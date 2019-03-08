@@ -9,6 +9,21 @@
 ### Implement Suggested improvements (Daniel, Carly)
 - Notepad website feature, sidebar for users to take notes. (Daniel)
 
+### Create and add/animate 3d models
+- Locker
+- Decoder lock/Code lockbox
+
+### Finish Microgames Visual assets
+- Torn photograph
+- Correct/Incorrect sprites
+
+### Finalize Website
+- Layout (Carly, Julissa)
+- Visual Assets (Dominic)
+- Bug Fixing (Daniel)
+
+### Final testing
+
 ### Create slideshow for presentation 20 minutes
 - Pre-production
 - 
