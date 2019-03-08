@@ -24,9 +24,11 @@
 
 ### Final testing
 
-### Create slideshow for presentation 20 minutes
+### Create presentation for 15th, 10 minutes slideshow, 10 minutes demo?
+#### Slideshow
 - Pre-production
-- 
+#### Demo
+- Complete demo while someone else talks over features
 
 
 ## Sprint Review
