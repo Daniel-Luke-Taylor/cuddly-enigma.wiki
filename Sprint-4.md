@@ -8,14 +8,15 @@
 
 ### Implement Suggested improvements (Daniel, Carly)
 - Notepad website feature, sidebar for users to take notes. (Daniel)
+- Notes icon so users know how to access notes. (Daniel)
 
 ### Create and add/animate 3d models
-- Locker
-- Decoder lock/Code lockbox
+- Locker (Daniel)
+- Decoder lock/Code lockbox (Carly)
 
-### Finish Microgames Visual assets
+### Finish Microgames Visual assets (Dominic)
 - Torn photograph
-- Correct/Incorrect sprites
+- Reward Images
 
 ### Finalize Website
 - Layout (Carly, Julissa)
@@ -36,3 +37,11 @@
 - Notepad feature was started and completed.
 
 ### Week 2
+- 3D models were created, animated and added to the unity project.
+- Notes icon was added to the website after feedback.
+- Layout of site assets was finalized.
+- Unobtainable item bug on the website was fixed.
+- Torn photograph was completed and added to the unity project.
+- Reward images were created and added to the project.
+- Remaining visual assets were created and added to the site.
+- Rough slideshow was created containing pre-production and group work methods. (Julissa)
