@@ -26,15 +26,23 @@
 
 ### Week 1
 -	Unity Microgames fully tested, fixed wrapper issue of web player.
+
 -	More assets collated into the artefact.
+
 -	Majority of facial composites completed.
 
 
 ### Week 2
 -	Artefact tested against requirements, refinement required for flow of play through.
+
 -	Photograph mini game assets completed ready for implementation.
--	Facial composites completed
+
+-	Facial composites completed.
+
 -	Unity Microgames fully tested, identified and fixed wrapper issue of web player.
+
 -	Book Model and cover completed and implemented.
+
 -	Visual assets for evidence page almost completed, still requires 3 additional images.
+
 -	Microgame modelling almost completed.
