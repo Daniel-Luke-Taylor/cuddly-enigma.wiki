@@ -30,5 +30,18 @@
 
 
 ## Sprint Review
+### Week 1
+- Basic website template has been made, with space left to insert content 
+- Layout of pages has been discussed, with some page designs being implemented immediately
+- Narrative has been decided upon, with work starting to be done on characters, profiles and evidence
+- Designs for narrative elements are being made, which further brings together the narrative
+- Colour scheme has been decided
+- Screen flow has been decided, with links between minigames being organised to correspond with the narrative
+- No news on art elements yet, as team member not present
 
-PENDING
+### Week 2
+- Content begun to be inserted and layout finalised
+- Website flow has been organised to enable movement between pages
+- Order of microgames decided, as well as flow between them for advancing narrative 
+- Colour scheme begun to be implemented with regards to asset creation
+- Updates on art elements discussed and implementation started
