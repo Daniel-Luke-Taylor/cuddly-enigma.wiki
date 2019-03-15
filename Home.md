@@ -28,5 +28,5 @@ The conceptualised artefact provides the team a range of website-based tools and
 ### S Drive Location
 * S:\CIS\Uploads\COMP1597\CW2\dt0379q
 
-### GitHub Environment
+### GitHub Environment (Deployed Artefact)
 * http://daniel-luke-taylor.github.io/cuddly-enigma
