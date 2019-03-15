@@ -22,6 +22,9 @@ The conceptualised artefact provides the team a range of website-based tools and
 ### Video Demo
 * https://drive.google.com/drive/folders/1goIdpxP3qSF8WGdJBBEvXOu0Y0bogmvz?usp=sharing
 
+### Feedback
+* https://github.com/Daniel-Luke-Taylor/cuddly-enigma/blob/master/Testing.pdf 
+
 ## 15/03/2019 Finished Artifact
 * https://github.com/Daniel-Luke-Taylor/cuddly-enigma/releases/tag/v1.0
 
