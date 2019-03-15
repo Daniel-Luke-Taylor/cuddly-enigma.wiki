@@ -24,3 +24,6 @@ The conceptualised artefact provides the team a range of website-based tools and
 
 ## 15/03/2019 Finished Artifact
 * https://github.com/Daniel-Luke-Taylor/cuddly-enigma/releases/tag/v1.0
+
+### S Drive Location
+* S:\CIS\Uploads\COMP1597\CW2\dt0379q
