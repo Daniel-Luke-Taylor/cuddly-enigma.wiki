@@ -40,5 +40,3 @@
 -	Facial composites completed.
 
 -	Unity Microgames fully tested.
-
--	Visual assets for evidence page almost completed, still requires 3 additional images.
