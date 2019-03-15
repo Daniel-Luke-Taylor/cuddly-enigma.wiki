@@ -25,7 +25,7 @@
 ## Sprint Review
 
 ### Week 1
--	Unity Microgames fully tested, fixed wrapper issue of web player.
+-	Website functionality fully tested.
 
 -	More assets collated into the artefact.
 
@@ -39,7 +39,7 @@
 
 -	Facial composites completed.
 
--	Unity Microgames fully tested, identified and fixed wrapper issue of web player.
+-	Unity Microgames fully tested.
 
 -	Book Model and cover completed and implemented.
 
