@@ -29,7 +29,7 @@
 
 -	More assets collated into the artefact.
 
--	Majority of facial composites completed.
+-	3/5 facial composites completed.
 
 
 ### Week 2
