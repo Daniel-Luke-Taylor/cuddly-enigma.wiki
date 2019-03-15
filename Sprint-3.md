@@ -41,8 +41,4 @@
 
 -	Unity Microgames fully tested.
 
--	Book Model and cover completed and implemented.
-
 -	Visual assets for evidence page almost completed, still requires 3 additional images.
-
--	Microgame modelling almost completed.
